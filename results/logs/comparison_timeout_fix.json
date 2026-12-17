@@ -1,0 +1,82 @@
+{
+  "team_stamp": "Abeera Farhan (458060) | Maryam Fatima (486678) | Syeda Hania Batool (462945)",
+  "settings": "Fog ON, tolls ON, fragile P2 ON; initial planning map; 300000 states; 120 seconds",
+  "rows": [
+    {
+      "algorithm": "bfs",
+      "direct": {
+        "status": "success",
+        "algorithm": "bfs",
+        "heuristic": "none",
+        "states": [],
+        "actions": [],
+        "total_cost": 84.0,
+        "toll_used": 3,
+        "nodes_expanded": 248670,
+        "nodes_generated": 1732658,
+        "path_cycles_skipped": 0,
+        "runtime_seconds": 95.60877279995475,
+        "peak_memory_bytes": 0,
+        "memory_measured": false,
+        "iterations": [],
+        "solution_depth": 40
+      },
+      "comparison": {
+        "status": "success",
+        "algorithm": "bfs",
+        "heuristic": "none",
+        "states": [],
+        "actions": [],
+        "total_cost": 84.0,
+        "toll_used": 3,
+        "nodes_expanded": 248670,
+        "nodes_generated": 1732658,
+        "path_cycles_skipped": 0,
+        "runtime_seconds": 82.47945899993647,
+        "peak_memory_bytes": 0,
+        "memory_measured": false,
+        "iterations": [],
+        "solution_depth": 40
+      },
+      "peak_process_memory_bytes": 129949696
+    },
+    {
+      "algorithm": "ucs",
+      "direct": {
+        "status": "success",
+        "algorithm": "ucs",
+        "heuristic": "none",
+        "states": [],
+        "actions": [],
+        "total_cost": 84.0,
+        "toll_used": 3,
+        "nodes_expanded": 121703,
+        "nodes_generated": 873010,
+        "path_cycles_skipped": 0,
+        "runtime_seconds": 22.199031300027855,
+        "peak_memory_bytes": 0,
+        "memory_measured": false,
+        "iterations": [],
+        "solution_depth": 40
+      },
+      "comparison": {
+        "status": "success",
+        "algorithm": "ucs",
+        "heuristic": "none",
+        "states": [],
+        "actions": [],
+        "total_cost": 84.0,
+        "toll_used": 3,
+        "nodes_expanded": 121703,
+        "nodes_generated": 873010,
+        "path_cycles_skipped": 0,
+        "runtime_seconds": 50.481500299996696,
+        "peak_memory_bytes": 0,
+        "memory_measured": false,
+        "iterations": [],
+        "solution_depth": 40
+      },
+      "peak_process_memory_bytes": 87461888
+    }
+  ]
+}

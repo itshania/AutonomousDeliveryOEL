@@ -1,0 +1,209 @@
+{
+  "team_stamp": "Abeera Farhan (458060) | Maryam Fatima (486678) | Syeda Hania Batool (462945)",
+  "settings": {
+    "fog": true,
+    "tolls": true,
+    "fragile": true,
+    "rival": false,
+    "slip": 0,
+    "seed": 8,
+    "max_states": 200000,
+    "search_time": 20,
+    "depth_limit": 80
+  },
+  "initial_plans": [
+    {
+      "algorithm": "bfs",
+      "status": "timeout",
+      "nodes_expanded": 125603,
+      "seconds": 20.032588799949735,
+      "cost": null,
+      "depth": null,
+      "last_iteration": null
+    },
+    {
+      "algorithm": "ucs",
+      "status": "success",
+      "nodes_expanded": 121703,
+      "seconds": 8.712334700045176,
+      "cost": 84.0,
+      "depth": 40,
+      "last_iteration": null
+    },
+    {
+      "algorithm": "dls",
+      "status": "expansion_limit",
+      "nodes_expanded": 200000,
+      "seconds": 9.225858699996024,
+      "cost": null,
+      "depth": null,
+      "last_iteration": {
+        "depth": 80,
+        "expanded": 200000,
+        "status": "expansion_limit"
+      }
+    },
+    {
+      "algorithm": "ids",
+      "status": "expansion_limit",
+      "nodes_expanded": 200000,
+      "seconds": 9.51171610003803,
+      "cost": null,
+      "depth": null,
+      "last_iteration": {
+        "depth": 7,
+        "expanded": 159057,
+        "status": "expansion_limit"
+      }
+    }
+  ],
+  "larger_limit_episodes": [
+    {
+      "algorithm": "bfs",
+      "limits": {
+        "max_states": 300000,
+        "search_time": 40,
+        "max_depth": 80
+      },
+      "initial_plan": {
+        "status": "success",
+        "nodes_expanded": 248670,
+        "seconds": 16.670419099973515,
+        "cost": 84.0,
+        "depth": 40
+      },
+      "episode": {
+        "status": "win",
+        "reason": "all_delivered",
+        "steps": 48,
+        "delivered_stops": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "planning_calls": 36,
+        "runtime_seconds": 77.27199079992715,
+        "movement_cost": 304.0,
+        "planning_statuses": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "approx_ui_total_seconds": 93.94240989990067
+    },
+    {
+      "algorithm": "ucs",
+      "limits": {
+        "max_states": 300000,
+        "search_time": 40,
+        "max_depth": 80
+      },
+      "initial_plan": {
+        "status": "success",
+        "nodes_expanded": 121703,
+        "seconds": 8.763165499898605,
+        "cost": 84.0,
+        "depth": 40
+      },
+      "episode": {
+        "status": "win",
+        "reason": "all_delivered",
+        "steps": 63,
+        "delivered_stops": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "planning_calls": 44,
+        "runtime_seconds": 51.329889100044966,
+        "movement_cost": 274.0,
+        "planning_statuses": [
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success",
+          "success"
+        ]
+      },
+      "approx_ui_total_seconds": 60.09305459994357
+    }
+  ],
+  "measurement_note": "Initial-plan time and nodes are separate from the complete fog episode. UI total time is approximately initial-plan time plus episode runtime. Memory tracing was disabled, matching the UI. These checks do not replace the report benchmark."
+}

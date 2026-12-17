@@ -1,0 +1,91 @@
+{
+  "team_stamp": "Abeera Farhan (458060) | Maryam Fatima (486678) | Syeda Hania Batool (462945)",
+  "source": "src/search.py",
+  "source_sha256": "b70dff8eb36a40b082d47fe6c558108a823b6d7fe4523e89364d9b3c57a1f1f9",
+  "images": [
+    {
+      "algorithm": "BFS - Breadth-first search",
+      "file": "01_BFS.png",
+      "width": 1700,
+      "height": 2578,
+      "source_ranges": [
+        [
+          132,
+          198
+        ]
+      ]
+    },
+    {
+      "algorithm": "UCS - Uniform-cost search",
+      "file": "02_UCS.png",
+      "width": 1700,
+      "height": 2578,
+      "source_ranges": [
+        [
+          132,
+          198
+        ]
+      ]
+    },
+    {
+      "algorithm": "DLS - Depth-limited search",
+      "file": "03_DLS.png",
+      "width": 1700,
+      "height": 2346,
+      "source_ranges": [
+        [
+          201,
+          252
+        ],
+        [
+          296,
+          300
+        ]
+      ]
+    },
+    {
+      "algorithm": "IDS - Iterative deepening search",
+      "file": "04_IDS.png",
+      "width": 1700,
+      "height": 2762,
+      "source_ranges": [
+        [
+          292,
+          309
+        ],
+        [
+          201,
+          252
+        ]
+      ]
+    },
+    {
+      "algorithm": "Greedy best-first search",
+      "file": "05_Greedy.png",
+      "width": 1700,
+      "height": 2578,
+      "source_ranges": [
+        [
+          132,
+          198
+        ]
+      ]
+    },
+    {
+      "algorithm": "A* - A-star search",
+      "file": "06_Astar.png",
+      "width": 1700,
+      "height": 2794,
+      "source_ranges": [
+        [
+          132,
+          198
+        ],
+        [
+          311,
+          314
+        ]
+      ]
+    }
+  ]
+}
